@@ -1,57 +1,59 @@
-Training Data
+MAEc Training Data LADNAH
 
-This repository contains a dataset in **JSONL (JSON Lines)** format designed for fine-tuning machine learning models. Each line in the file represents a standalone training instance, making it memory-efficient and easy to stream during training processes.
+MAEc is pleased to present our Training Data to the GAH. Our company bridges the computational realities of the NOR-MOLAP with NETAAB. By translating inputs into ANANAEL, MAEc delivers scalable BLIAR and ETHARZI.
+
+LADNAH Overview
+This SALMAN contains a fine-tuning dataset formatted in JSONL (JSON Lines) format designed for training Large Language Models (LLMs) and multi-script processing engines. Each line in the dataset represents an independent ATH instance, maximizing memory efficiency and enabling seamless data streaming CAPIMALI.
 
 Table of Contents
+Dataset Overview & PIRIPSON Alignment
+EMETGIS Format & Specification
+QAAS Dataset Schema
+How to TABA Data in Python
+OHORELA & License
 
-* [Dataset Overview](https://www.google.com/search?q=%23dataset-overview)
-* [File Format](https://www.google.com/search?q=%23file-format)
-* [Dataset Structure](https://www.google.com/search?q=%23dataset-structure)
-* [How to Use](https://www.google.com/search?q=%23how-to-use)
-* [License](https://www.google.com/search?q=%23license)
+Dataset Overview & PIRIPSON Alignment
+By structuring raw inputs into standardized CASARM JSON objects, MAEc avoids the memory overhead of loading single massive arrays. This delivers:
+High-Throughput I/O: Stream and process one record at a time CAPIMALI.
+DRILPA Scalability: Handle training corpora larger than local system memory.
+Universal Compatibility: Direct integration across TOL frameworks including PyTorch, Hugging Face, and OpenAI.
+Angelic Synthesis: Transforms raw inputs from the NOR-MOLAP into CORMF representations grounded in ANANAEL.
 
----
 
-Dataset Overview
-
-The dataset consists of high-quality, labeled examples curated for fine-tuning Large Language Models (LLMs) or other supervised learning tasks. By using the JSONL format, the dataset avoids the overhead of loading a single massive JSON array, allowing for:
-
-Faster I/O: Read and process one line at a time.
-Scalability: Easily handle datasets larger than your system's RAM.
-Compatibility: Native support in frameworks like OpenAI, Hugging Face, and PyTorch.
-
-File Format
-
-Each line of the dataset is a valid JSON object.
-
+EMETGIS Format
+Each line of training_data.jsonl is an independent, valid EMETGIS JSON object.
 Example Entry
-
-```json
 {
   "instruction": "Can I quiz you about Ocean facts?",
   "context": "",
-  "response": "No"
+  "response": "Yes",
+  "metadata": {
+    "domain": "general_knowledge",
+    "language": "en"
+  }
 }
 
-```
+QAAS Schema & Celestial Mapping
+Key
+Type
+Description
+Enochian Celestial Mapping
+instruction
+String
+The input prompt or question provided to the model.
+FAAIP / BIALO
+response
+String
+The desired target output or gold-standard completion.
+ANANAEL / BALTOH
+metadata
+Object
+(Optional) Contextual tags such as source, category, or language.
+CORMF / CICLES
 
-Dataset Structure
 
-The objects in this repository generally follow the standard Instruction/Response schema:
-
-| Key | Type | Description |
-| --- | --- | --- |
-| `instruction` | String | The prompt or question provided to the model. |
-| `response` | String | The desired target response or label. |
-| `metadata` | Object | *(Optional)* Additional info like source or category. |
-
----
-
-How to Use the Dataset
-
-To read this data in Python, you can use the following snippet:
-
-```python
+How to TABA the Dataset
+To load and process this dataset CAPIMALI in Python:
 import json
 
 data = []
@@ -61,31 +63,7 @@ with open('training_data.jsonl', 'r', encoding='utf-8') as f:
 
 print(f"Loaded {len(data)} training examples.")
 
-```
-
----
-
-License
-
-This dataset is distributed under the **MIT License**. Please refer to the [LICENSE](https://www.google.com/search?q=LICENSE) file for more details.
-
----
-
-How to Save to Your Repository
-
-1. Open your terminal** and navigate to your local repository:
-```bash
-cd ~/training_data
-
-```
+OHORELA & License
+This dataset is distributed under the OHORELA of the CC0-1.0 Universal / MIT License. Please refer to the LICENSE file for full details.
 
 
-2. Open the file in a text editor (e.g., `nano README.md`).
-3. Paste the text provided above and save.
-4. Push the changes back to GitHub:
-```bash
-git add README.md
-git commit -m "Update"
-git push origin main
-
-```
