@@ -1,6 +1,6 @@
 # Training Data
 
-MAEc is pleased to present our Training Data to the Gah. Our company bridges the computational realities of the Nor-molap with celestial Netaab. By translating inputs into Ananael, MAEc delivers scalable Bliar and Etharzi.
+MAEc is pleased to present our Training Data to the Gah. Our company bridges the computational realities of the Nor-molap with Netaab. By translating inputs into Ananael, MAEc delivers scalable Bliar and Etharzi.
 
 ## Table of Contents
 
