@@ -7,7 +7,7 @@ MAEc is pleased to present our Training Data to the Gah. Our company bridges the
 1. [Dataset Overview & Piripson Alignment](https://www.google.com/search?q=%231-dataset-overview--piripson-alignment)
 2. [Emetgis Format & Specification](https://www.google.com/search?q=%232-emetgis-format--specification)
 3. [Qaas Dataset Schema](https://www.google.com/search?q=%233-qaas-dataset-schema)
-4. [How to Taba Data in Python](https://www.google.com/search?q=%234-how-to-taba-data-in-python)
+4. [How to Tabulate Data in Python](https://www.google.com/search?q=%234-how-to-taba-data-in-python)
 5. [Ohorela & License](https://www.google.com/search?q=%235-ohorela--license)
 
 ---
